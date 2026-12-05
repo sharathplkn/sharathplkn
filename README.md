@@ -1,6 +1,6 @@
 <!-- Header -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0891b2&height=180&section=header&text=P%20K%20Sharath&fontSize=48&fontColor=ffffff" alt="P K Sharath banner" width="100%">
+  <img src="banner.gif" alt="P K Sharath banner" width="100%">
 </div>
 
 <!-- Introduction -->
@@ -38,11 +38,11 @@
 | Project | What it does | Built with |
 |---|---|---|
 | **NSS Management System** | In active use at my college: attendance, volunteers, events, PDF reports | Django, SQLite, JavaScript |
-| **Indian Legal Assistant** | Answers questions on India's new criminal laws (BNS, BNSS, BSA) | FastAPI, LangChain, ChromaDB |
+| [**Indian Legal Assistant**](https://github.com/sharathplkn/LEGAL-AI-SYSTEM) | Answers questions on India's new criminal laws (BNS, BNSS, BSA) | FastAPI, LangChain, ChromaDB |
 | [**Chest X-Ray Report Generation**](https://github.com/sharathplkn/cnxb2) | Generates reports from X-ray images (study project) | PyTorch, CNN, Transformer |
 | [**Patient Survival Prediction**](https://github.com/sharathplkn/PSP) | Compares ML models in a dashboard | Scikit-learn, Streamlit |
-| **Kalotsavam 2026 Portal** | Team project for event registration and results | Django |
-| **Bytez Premier League** | Football league management platform | Django |
+| [**Kalotsavam 2026 Portal**](https://github.com/sharathplkn/kalolsavam-archive) | Team project for event registration and results | Django |
+| [**Bytez Premier League**](https://github.com/sharathplkn/bpl) | Football league management platform | Django |
 
 <!-- GitHub Stats -->
 <div align="center">
