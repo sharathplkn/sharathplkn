@@ -6,7 +6,7 @@
 <!-- Introduction -->
 <div align="center">
   <h1>👋 Hi, I'm P K Sharath</h1>
-  <h3>Python & Django Developer | AI/ML | Bengaluru, India</h3>
+  <h3>Python & Django Developer | AI/ML |</h3>
 
   [![Email](https://img.shields.io/badge/Email-sharathpk1707%40gmail.com-blue?style=flat-square&logo=gmail)](mailto:sharathpk1707@gmail.com)
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-sharathpk17-0077B5?style=flat-square)](https://www.linkedin.com/in/sharathpk17)
